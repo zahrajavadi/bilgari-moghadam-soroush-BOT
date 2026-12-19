@@ -1,0 +1,3 @@
+plustik
+python-dotenv
+CairoSVG>=2.7.1
